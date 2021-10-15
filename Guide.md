@@ -2,14 +2,14 @@ Generate a scraper using a config file and a variants extractor strategy, extend
 
 Table of contents
 
-- Creating a new scraper
-- Running the scraper
-- Scraper structure
-- Variants strategies
-- Using a custom variants extractor
+- [Creating a new scraper](#creating-new-scraper)
+- [Running the scraper](#running-the-scraper)
+- [Scraper structure](#scraper-structure)
+- [Variants strategies](#)
+- [Using a custom variants extractor](#)
 
 
-## Creating a new scraper
+<h2 id="creating-new-scraper">Creating a new scraper</h2>
 
 ### Create your provider branch
 
@@ -36,7 +36,7 @@ export const scraperConfig: TScraperConfig = {
 ```
 
 
-## Running the scraper
+<h2 id="running-the-scraper">Running the scraper</h2>
 
 The scraper needs a urls.yml file in order to take urls to scrape. You can use your own urls, or let the tool generate the urls for you.
 
@@ -71,8 +71,7 @@ So, running `yarn scrape generalScraper:jrdunn 4` will create a file
 
 Then will execute the scraper for this urls.
 
-
-## Scraper structure
+<h2 id="scraper-structure">Scraper structure</h2>
 
 The scraperConfig object exported by your config file consists of different configurations. 
 

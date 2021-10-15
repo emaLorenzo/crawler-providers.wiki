@@ -1,5 +1,7 @@
 Generate a scraper using a config file and a variants extractor strategy, extend if needed.
 
+# Fundamentals
+
 This guide will walk you through the process of creating a scraper that collects always the same information for different pages and creates a normalized product for each url of the page. We call each page to be scraped a **provider**.
 
 Table of contents

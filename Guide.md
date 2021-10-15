@@ -73,7 +73,27 @@ So, running `yarn generate urls jrdunn 4` will create a file
  - https://jrdunn.com/henri-daussi-wedding-band-r27-3ha.html
 ```
 
-Then will execute the scraper for this urls.
+Then will execute the scraper for this URLs.
+
+### Additional commands
+
+_(Please notice that the following --flags can be shortened like this: -f)_
+
+Running `yarn scrape --url <URL>` will begin the scraping process for the given URL.
+The provider name will be taken from the URL's domain name if no `--provider <name>` was supplied.
+
+Running `yarn scrape --debug <prop1> <prop2> ...` will log the scraper output in console for the provided properties.
+Eg:
+```
+yarn scrape -u www.providername.com/product/best-product-ever.html -d real_price higher_price
+
+outputs:
+{
+  url: 'www.providername.com/product/best-product-ever.html',
+  real_price: 89,
+  higher_price: 109
+}
+```
 
 <h2 id="scraper-structure">Scraper structure</h2>
 

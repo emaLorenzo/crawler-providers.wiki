@@ -75,7 +75,7 @@ These extractors are specific to get the additionalSections of a product
 #### Accordions (`"accordions"`)
 
 _Use case example:_
-![Accordions Example](https://drive.google.com/uc?id=1zewHl_1sGl_07bcjzYMBMxB72v0Xruhj)
+![Accordions Example](https://static.remotasks.com/uploads/flamingo/scrapers/docs/extractors/accordions.gif)
 
 _Parameters:_
 
@@ -423,7 +423,7 @@ Get images from matching images urls using a RegExp in the `outerHTML` of a base
 #### Carousel (`carousel`)
 
 _Use case example:_
-![Carousel Example](https://drive.google.com/uc?id=1O3my8HHjDnYmVBMO0OXL8Fd4iTBvmm_m)
+![Carousel Example](https://static.remotasks.com/uploads/flamingo/scrapers/docs/extractors/carousel.gif)
 
 Get images by moving through a carousel either by clicking the "next" arrow or simulating the usage of a keyboard.
 
@@ -466,7 +466,7 @@ _Parameters:_
 #### Thumbnails (`thumbnails`)
 
 _Use case example:_
-![Thumbnails Example](https://drive.google.com/uc?id=1JFk6WkWcvFBuy6k3cCh-dV-oMRFxa--t)
+![Thumbnails Example](https://static.remotasks.com/uploads/flamingo/scrapers/docs/extractors/thumbnails.gif)
 
 Get images by clicking on thumbnails and getting the urls from visible images.
 

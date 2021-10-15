@@ -1,5 +1,3 @@
-## Mision
-
 The idea of the extractors is to make the extraction of data from different sources as generic and abstract as possible to reuse code, normalize the results of the scrapers, and facilitate the development of new scrapers.
 
 ## Using the Extractors
@@ -36,19 +34,17 @@ An example of an extractor configuration:
 
 There are some things that almost all the extractors have in common:
 
-- **`extractorType`**: is always required should be a valid extractor type
-- **`validation.mandatory`**: is optional and if its `true` the result should exist and depending on the extractors other checks may apply.
+- **`extractorType`**: _Required._ Should be a valid extractor type
+- **`validation.mandatory`**: _Optional._ If its `true` the result should exist and depending on the extractors other checks may apply.
 
-- **`extractorParams.strategy`**: is almost always present, should correspond to a valid strategy of the selected `extractorType`. If it's not necessary is because the `extractorType` only have a `"default"` strategy
+- **`extractorParams.strategy`**:_Optional._ Is almost always present, should correspond to a valid strategy of the selected `extractorType`. If it's not necessary is because the `extractorType` only have a `"default"` strategy
 
-- **`extractorParams.strategy`**: is almost always present, should correspond to a strategy of the selected `extractorType`
-
-- **`extractorParams.postProcess`**: this attribute is optional and consists of an array of functions to modify the obtained result by the provider. **The last postProcess function of the array should return the expected return type of the extractor**. The functions receive 2 parameters:
+- **`extractorParams.postProcess`**: _Optional._ Consists of an array of functions to modify the obtained result by the provider. **The last postProcess function of the array should return the expected return type of the extractor**. The functions receive 2 parameters:
   - `result`: the obtained result of the extractor or the last postProcessFn result
   - `data.input`: Depending on the extractor input the object could contain: `windowObject`, `pageData`, `page`, `customData`.
   - `data.config`: Object that contains the configuration of the extractor.
 
-* **`extractorParams.preProcess`**: optional attribute, consists of an array of functions to execute before the extractor starts to get data. It receives 2 parameters: `input` and `config` (explained in `extractorParams.postProcess`)
+* **`extractorParams.preProcess`**: _Optional._ Consists of an array of functions to execute before the extractor starts to get data. It receives 2 parameters: `input` and `config` (explained in `extractorParams.postProcess`)
 
 The rest of the attributes inside `extractorParams` are attributes to configure the extractors to work as expected.
 In the example: `unique:true` indicates that the text obtained from the `selector`'s `attribute` should only correspond to the first element that matches the selector (in this case internally uses `document.querySelector`)
@@ -93,8 +89,8 @@ _Parameters:_
 }
 ```
 
-- **`headersSelector`**: Selector or array of selectors to get headers texts (from elements `textContent`).
-- **`contentSelector`**: Selector or array of selectors to get content of sections as HTML (from elements `outerHTML`).
+- **`headersSelector`**: _Required._ Selector or array of selectors to get headers texts (from elements `textContent`).
+- **`contentSelector`**: _Required._ Selector or array of selectors to get content of sections as HTML (from elements `outerHTML`).
 - **`descriptionPlacements`**: _Optional_. Object to specify the description placement of any obtained section. The sections are matched if the string in the array is included in their header title.
 - **`defaultDescriptionPlacement`**: _Optional_. Default description placement to use in sections not specified in `descriptionPlacement`
 - **`filteredSections`**: _Optional_. An array of strings to filter sections by header title. If the header title match any `RegExp(string)` of the array is not returned.
@@ -116,7 +112,7 @@ _Parameters:_
 
 - **`header`**: _Required if `headerPath` is not defined._ Hardcoded title of the section.
 - **`headerPath`**: _Required if `header` is not defined._ Path inside the `customData` to get header text.
-- **`contentPath`**: Path inside the `customData` to get section content
+- **`contentPath`**:_Required._ Path inside the `customData` to get section content
 - **`descriptionPlacement`**: _Optional_. Description placement to use in section. Default: `ADJACENT_DESCRIPTION`
 
 #### Selector (`selector`)
@@ -140,7 +136,7 @@ _Parameters:_
 
 - **`header`**: _Required if `headerSelector` is not defined._ Hardcoded title of the section.
 - **`headerSelector`**: _Required if `header` is not defined._ Selector to get headers texts (from element/s `innerText`).
-- **`contentSelector`**: Selector to get content HTMLs (from element/s `outerHTML`).
+- **`contentSelector`**:_Required._ Selector to get content HTMLs (from element/s `outerHTML`).
 - **`descriptionPlacement`**: _Optional_. Description placement to use in section. Default: `ADJACENT_DESCRIPTION`
 - **`headerSelectorUnique`**: _Optional. Default: `true`_. Indicates if text obtained in `headerSelector` should be obtained from a unique element or all matching elements.
 - **`contentSelectorUnique`**: _Optional. Default: `true`_. Same as `headerSelectorUnique` but for the content HTMLs.
@@ -163,7 +159,7 @@ _Parameters:_
 }
 ```
 
-- **`regex`**: _Required if `headerSelector` is not defined._ Hardcoded title of the section.
+- **`regex`**: _Required._ If `headerSelector` is not defined.\_ Hardcoded title of the section.
 
 #### Selector Attribute (`selectorAttribute`)
 

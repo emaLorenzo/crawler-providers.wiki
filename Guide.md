@@ -8,7 +8,6 @@ Table of contents
 - Variants strategies
 - Using a custom variants extractor
 
----
 
 ## Creating a new scraper
 
@@ -36,7 +35,6 @@ export const scraperConfig: TScraperConfig = {
 }
 ```
 
----
 
 ## Running the scraper
 
@@ -73,7 +71,6 @@ So, running `yarn scrape generalScraper:jrdunn 4` will create a file
 
 Then will execute the scraper for this urls.
 
----
 
 ## Scraper structure
 

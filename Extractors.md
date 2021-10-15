@@ -1,5 +1,3 @@
-# Scrapers Extractors
-
 ## Mision
 
 The idea of the extractors is to make the extraction of data from different sources as generic and abstract as possible to reuse code, normalize the results of the scrapers, and facilitate the development of new scrapers.

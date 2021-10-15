@@ -2,7 +2,7 @@
 
 ## Mision
 
-The idea of the extractors of to abstract the extraction of data from different sources to reuse code, normalize results of the scrapers, and facilitate the development of new scrapers
+The idea of the extractors is to make the extraction of data from different sources as generic and abstract as possible to reuse code, normalize the results of the scrapers, and facilitate the development of new scrapers.
 
 ## Using the Extractors
 

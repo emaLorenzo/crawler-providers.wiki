@@ -1,8 +1,44 @@
-Generate a scraper using a config file and a variants extractor strategy, extend if needed.
+``````Generate a scraper using a config file and a variants extractor strategy, extend if needed.
 
 # Fundamentals
 
 This guide will walk you through the process of creating a scraper that collects always the same information for the different urls of a webpage and creates a normalized product for each. We call each page to be scraped a **provider**. Each product url could contain different variations of the product, for example it could contain buttons to change the color or size. We call each of this a **variant** of the product.
+
+```  id: string
+  title: string
+  subTitle?: string
+  url: string
+  metadata: TProductMetadata = {}
+  images: string[] = []
+  videos: string[] = []
+  description?: string
+  additionalSections: IDescriptionSection[] = []
+  currency?: string
+  sku?: string
+  brand?: string
+  subBrand?: string
+  size?: string
+  realPrice?: number
+  higherPrice?: number
+  availability?: boolean
+  itemGroupId?: string
+  color?: string
+  options?: { [key: string]: string }
+  gender?: string
+  breadcrumbs?: string[]
+  colorFamily?: string
+  parentWebsiteUrl?: string
+  ageGroup?: string
+  bullets: string[] = []
+  keyValuePairs?: { [key: string]: string }
+  sizeChartHtml?: string
+  sizeChartUrls?: string[]
+  sizeChartTitles?: string[]
+  sizeChartData?: string[] | { [key: string]: any }
+  matchableIds?: string[]
+  fbPixelContentId?: string
+  fbPixelContentType?: string
+  jobId?: string```
 
 Table of contents
 

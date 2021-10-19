@@ -1,4 +1,5 @@
 [[/images/flamingo_logo.png|Flamingo logo]]
+  * [Fundamentals](./Fundamentals)
   * [Guide](./Guide)
     * [Creating a new scraper](./Creating-a-new-scraper)
   * [API](./API)

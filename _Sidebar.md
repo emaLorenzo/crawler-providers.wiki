@@ -4,3 +4,4 @@
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [Running the scraper](./Running-the-scraper)
   * [API Reference](./API)
+    * [Product](./Product)

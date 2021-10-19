@@ -47,6 +47,8 @@ By the way, this are the pieces of information that composes a **product**.
 ```
 
 
+
+
 <h2 id="creating-new-scraper">Creating a new scraper</h2>
 
 ### Create your provider branch

@@ -1,6 +1,8 @@
-This guide will walk you through the process of creating a scraper that collects always the same information for the different urls of a webpage and creates a normalized product for each. We call each page to be scraped a **provider**. Each product url could contain different variations of the product, for example it could contain buttons to change the color or size. We call each of this a **variant** of the product. Our end goal is _to create a product for each posible variants combination of a provider_.
+Let's start by understanding what's the information we need to collect from each provider.
 
-By the way, this are the pieces of information that composes a **product**.
+## Product
+This are the pieces of a product, not every provider will have everything but you should take a deep look to fill as many fields of a product as posible. Always filling the product with information that's visible to the end user, so if you find additional info that's hidden in the source code that shouldn't be added.
+
 ```
   id: string
   title: string

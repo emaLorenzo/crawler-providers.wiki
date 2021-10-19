@@ -1,4 +1,4 @@
-### Docs
+### [Docs](./Home)
   * [Fundamentals](./Fundamentals)
   * [Guide](./Guide)
     * [Creating a new scraper](./Creating-a-new-scraper)

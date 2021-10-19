@@ -1,7 +1,6 @@
 [[/images/flamingo_logo.png|Flamingo logo]]
-
-  * [Getting Started](./Getting-Started)
   * [Guide](./Guide)
+    * [Creating a new scraper](./Creating-a-new-scraper)
   * [API](./API)
 
 

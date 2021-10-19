@@ -1,4 +1,4 @@
-### Create your provider branch
+## Create your provider branch
 
 First create a new branch for working on your provider, it has to follow the convention `provider/generalScraper__<provider>`.
 
@@ -7,7 +7,7 @@ For a provider called "jrdunn" you should run:
 `git checkout -b provider/generalScraper__jrdunn`
 
 
-### Create your config file
+## Create your config file
 
 Create a typescript file inside `src/providers/generalScraper/scraperConfigs` with the exact same name as your provider.
 

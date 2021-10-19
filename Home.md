@@ -2,15 +2,8 @@ Generate a scraper using a config file and a variants extractor strategy, extend
 
 # Crawler Provider Docs
 
-What follows is a guide to get you started. It will help you to understand the taxonomy of a product, the process of scraping a **provider**, creating a **product** using the scraping tool and debugging with the **QA tool**.
+This guide will walk you through the process of creating a scraper that collects always the same information for the different urls of a webpage and creates a normalized product for each. We call each page to be scraped a **provider**. Each product url could contain different variations of the product, for example it could contain buttons to change the color or size. We call each of this a **variant** of the product. Our end goal is to create a product for each posible variants combination of a provider.
 
 If you are looking for something specific [take a look at the API](./API "API").
 
-Table of contents
-
-- [Fundamentals](#fundamentals)
-- [Creating a new scraper](#creating-new-scraper)
-- [Running the scraper](#running-the-scraper)
-- [Scraper structure](#scraper-structure)
-- [Variants strategies](#)
-- [Using a custom variants extractor](#)
+Let's continue with [the fundamentals](./Fundamentals).

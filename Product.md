@@ -1,6 +1,6 @@
 <big><pre>
   [id](#id): string
-  title: string
+  [title](#title): string
   subTitle?: string
   url: string
   metadata: TProductMetadata = {}
@@ -32,9 +32,15 @@
 
 ### id
 
-  Type: `string`. Required.
+  Type: `string`. Required. Unique.
 
   Unique identifier that represents the variant.
   For each variant combination there should be a different id. You can generate and id combining unique attribute values.
 
   Example: `${itemGroupId}-${variant?.color || ''}-${variant?.size || ''}`
+
+### title
+
+  Type: `string`. Required.
+
+  Title of the product.

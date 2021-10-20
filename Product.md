@@ -3,10 +3,10 @@
   [title](#title): string
   [subTitle?](#subTitle): string
   [url](#url): string
-  [metadata](#metadata): { [key: string]: any } = {}
+  [metadata?](#metadata): { [key: string]: any } = {}
   [images](#images): string[] = []
-  videos: string[] = []
-  description?: string
+  [videos?](#videos): string[] = []
+  [description](#description): string
   additionalSections: IDescriptionSection[] = []
   currency?: string
   sku?: string
@@ -63,7 +63,7 @@
  
   Type: `{
   [key: string]: any
-}`. Required.
+}`.
 
   Anything additional to the product fields that could be useful. For example, API responses, site metatags or anything related to helping find out what happend in case of an error. This is not client relevant data.
 
@@ -73,7 +73,7 @@
 
   Type: `string[]`. Required.
 
-  Images array for the specific product variants without duplicates. If there are different resolutions for the same image it should be added only the bigger one. If the whole product family shares the same images those should be added. Only should be taken in count the images corresponding to a unique variant combination.
+  Images url array for the specific product variants without duplicates. If there are different resolutions for the same image it should be added only the bigger one. If the whole product family shares the same images those should be added. Only should be taken in count the images corresponding to a unique variant combination.
 
   Example: For a product with a red variant, only the images corresponding to the red variant should be added to the red product and so on for each variant.
 
@@ -83,4 +83,22 @@
   ❌  **It's an error:**
   * If another variant images are added in case selecting another variant **change** the images of the product.
   
+### videos
+
+  Type: `string[]`.
   
+  Videos url array for the specific product variants without duplicates. It could also be videos related to the product and not specific to the variant. Generic videos not related to the product shouldn't be added. Some videos are accesible after some clicks on a images gallery or pressing buttons.
+
+  Example: Youtube or Vimeo video urls showcasing the product.
+
+### description
+
+  Type: `string`. Required.
+
+  The plain-text that best describes the product. Usually is the closest text to the title. Should match with MAIN DESCRIPTION in description_structured.
+
+  Example: `Long lasting, sheer powder blush provides 10 hours of buildable, natural-looking cheek color for all skin tones.`
+
+  ❌  **It's an error:**
+  * Using a text that's not the best describing the product.
+  * Taking the description from different blocks of text on the page, it should be only only text paragraph.

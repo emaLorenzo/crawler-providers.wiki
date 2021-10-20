@@ -1,10 +1,10 @@
 <big><pre>
   [id](#id): string
   [title](#title): string
-  subTitle?: string
-  url: string
-  metadata: TProductMetadata = {}
-  images: string[] = []
+  [subTitle?](#subTitle): string
+  [url](#url): string
+  [metadata](#metadata): { [key: string]: any } = {}
+  [images](#images): string[] = []
   videos: string[] = []
   description?: string
   additionalSections: IDescriptionSection[] = []
@@ -43,4 +43,44 @@
 
   Type: `string`. Required.
 
-  Title of the product.
+  Product title or name of a product. Often the headline of the product page. This will be truncated to less than 65 characters in cases where the website contains a longer title. Do not include subtitles.
+
+### subTitle
+
+  Type: `string`.
+
+  A second title for the product. It's not a paragraph describing the product. Not very common.
+
+### url
+
+  Type: `string`. Required.
+
+  The url of the product being scraped.
+
+  Example: `request.pageUrl`
+
+### metadata
+ 
+  Type: `{
+  [key: string]: any
+}`. Required.
+
+  Anything additional to the product fields that could be useful. For example, API responses, site metatags or anything related to helping find out what happend in case of an error. This is not client relevant data.
+
+  Example: `mergeMetaTags(await extractMetaTags(page))`
+
+### images
+
+  Type: `string[]`. Required.
+
+  Images array for the specific product variants without duplicates. If there are different resolutions for the same image it should be added only the bigger one. If the whole product family shares the same images those should be added. Only should be taken in count the images corresponding to a unique variant combination.
+
+  Example: For a product with a red variant, only the images corresponding to the red variant should be added to the red product and so on for each variant.
+
+  ✅ **It's not an error:**
+  * If another variant images are added in case selecting another variant **don't change** the images of the product.
+
+  ❌  **It's an error:**
+  * If another variant images are added in case selecting another variant **change** the images of the product.
+  
+  

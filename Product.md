@@ -32,6 +32,8 @@
 
 ### id
 
+  Type: `string`. Required.
+
   Unique identifier that represents the variant.
   For each variant combination there should be a different id. You can generate and id combining unique attribute values.
 

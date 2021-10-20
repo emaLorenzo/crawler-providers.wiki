@@ -67,4 +67,4 @@ The data you see on the page could be taken from different ways.
 In order to extract the data for every variant is normal to need to click on the page so it renders different product options. You can use 
 Puppeteer to achieve that.
 
->Sometimes there are specific cases that are more difficult than others and maybe a college did already something similar, if you are stuck remember to use Slack to ask for help!
+>Sometimes there are specific cases that are more difficult than others and maybe a college did already something similar, if you are stuck remember to use Slack to ask for help! 

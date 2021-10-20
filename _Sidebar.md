@@ -3,5 +3,6 @@
   * [Guide](./Guide)
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [Running the scraper](./Running-the-scraper)
+    * [Debugging](./Debugging)
   * [API Reference](./API)
     * [Product](./Product)

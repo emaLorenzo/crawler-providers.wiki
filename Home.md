@@ -21,7 +21,7 @@ Table of contents
     * [postNavigateFns](./postNavigateFns)
     * [postProcessFns](./postProcessFns)
 
-First time? let's continue with [the fundamentals](./Fundamentals).
+First time? let's start with [the fundamentals](./Fundamentals).
 
 Wanna take a look at the steps? There is this [guide for you](./Guide).
 

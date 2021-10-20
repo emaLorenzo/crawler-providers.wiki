@@ -7,7 +7,7 @@
   [images](#images): string[] = []
   [videos?](#videos): string[] = []
   [description](#description): string
-  additionalSections: IDescriptionSection[] = []
+  [additionalSections](#additionalSections): IDescriptionSection[] = []
   currency?: string
   sku?: string
   brand?: string

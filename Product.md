@@ -1,6 +1,5 @@
-```
-class Product {
-  id: string
+<big><pre>
+  [id](#id): string
   title: string
   subTitle?: string
   url: string
@@ -29,10 +28,9 @@ class Product {
   sizeChartUrls?: string[]
   sizeChartTitles?: string[]
   sizeChartData?: string[] | { [key: string]: any }
-}
-```
+</pre></big>
 
-**id**
+### id
 
   Unique identifier that represents the variant.
   For each variant combination there should be a different id. You can generate and id combining unique attribute values.

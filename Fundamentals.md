@@ -52,10 +52,22 @@ _Things that are not colors or sizes but represents an option of the product lik
 ## The scraper
 We use [this tool](https://github.com/scaleapi/crawler-providers) to collect all this data. You will create a new scraper using this tool for each provider you work on. Each scraper only works for one provider, unless specific cases like repeated e-commerce.
 
+The tool runs [Puppeteer](https://pptr.dev/) so you will need to take a look at it docs in case you are not familiar yet.
+
 Work on your scraper locally and make sure it collects everything correctly, it will generate a JSON file that you can test on the [QA Tool](https://qa-tool.crawler.scale.com/) (more on debugging and testing [here](#)). Once you finish your scraper you will bring that JSON to a QA Team which will verify that everything is ok, if there is something missing they will let you know so you make the corresponding changes but if its ready then it will be merged and a Continuous Integration tool will run your scraper for every url of the provider's site (more on the scraper in production [here](#)). 
 
 ## Taking the data
-The data you see on the page could be taken from different ways. It could be direc
+The data you see on the page could be taken from different ways.
+
+* Using Puppeteer to extract it from the DOM.
+* From global objects with data you can use (take a look at the window object).
+* Intercepting network requests or responses.
+* Fetching some API.
+
+In order to extract the data for every variant is normal to need to click on the page so it renders different product options. You can use 
+Puppeteer to achieve that.
+
+>Sometimes there are specific cases that are more difficult than others and maybe a college did already something similar, if you are stuck remember to use Slack to ask for help!
 
 ### Mapping site info to values
 Let's suppose our provider is [altardstate](https://www.altardstate.com).

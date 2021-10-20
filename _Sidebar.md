@@ -5,5 +5,7 @@
     * [Running the scraper](./Running-the-scraper)
     * [Debugging](./Debugging)
   * [Known Issues](#)
+    * [Blocking HTTP Headers](#)
+    * [The Puppeteer instance don't match local](#)
   * [API Reference](./API)
     * [Product](./Product)

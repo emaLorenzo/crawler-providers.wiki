@@ -1,1 +1,1 @@
-💡 Found something that's missing? Any recommendation on improving the docs? Made a typo? Hit me up a Slack message (Emanuel Lorenzo) and I'll review it.
+💡 Found something that's missing? Any recommendation on improving the docs? Made a typo? Feel free to edit the docs or hit me up a Slack message (Emanuel Lorenzo) and I'll review it.

@@ -6,6 +6,21 @@ This guide will walk you through the process of creating a scraper that collects
 
 _Our end goal is to create a product for each posible variants combination of a provider._
 
+Table of contents
+  * [Fundamentals](./Fundamentals)
+  * [Guides](./Guide)
+    * [Creating a new scraper](./Creating-a-new-scraper)
+    * [The scraper config](./The-scraper-config)
+    * [Running the scraper](./Running-the-scraper)
+    * [Debugging](./Debugging)
+  * [Known Issues](#)
+    * [Blocking HTTP Headers](#)
+    * [The Puppeteer instance don't match local](#)
+  * [API Reference](./API)
+    * [Product](./Product)
+    * [postNavigateFns](./postNavigateFns)
+    * [postProcessFns](./postProcessFns)
+
 First time? let's continue with [the fundamentals](./Fundamentals).
 
 Wanna take a look at the steps? There is this [guide for you](./Guide).

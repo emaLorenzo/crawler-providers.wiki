@@ -1,6 +1,6 @@
 ### [Docs](./Home)
   * [Fundamentals](./Fundamentals)
-  * [Guides](./Guide)
+  * [Guides](./Guides)
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [The scraper config](./The-scraper-config)
     * [Running the scraper](./Running-the-scraper)

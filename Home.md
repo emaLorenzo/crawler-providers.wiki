@@ -6,6 +6,8 @@ This guide will walk you through the process of creating a scraper that collects
 
 _Our end goal is to create a product for each posible variants combination of a provider._
 
-Let's continue with [the fundamentals](./Fundamentals).
+First time? let's continue with [the fundamentals](./Fundamentals).
+
+Wanna take a look at the steps? There is this [guide for you](./Guide).
 
 If you are looking for something specific [take a look at the API](./API "API").

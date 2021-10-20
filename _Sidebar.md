@@ -4,7 +4,7 @@
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [The scraper config](./The-scraper-config)
     * [Running the scraper](./Running-the-scraper)
-    * [Using the Chrome extension](./chrome-extension)
+    * [Using the Chrome extension](./Chrome-extension)
     * [Debugging](./Debugging)
   * [Examples](./Examples)
   * [Known Issues](#)

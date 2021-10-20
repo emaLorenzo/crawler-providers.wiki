@@ -10,3 +10,4 @@
     * [The Puppeteer instance don't match local](#)
   * [API Reference](./API)
     * [Product](./Product)
+    * [postNavigateFns](./api/postNavigateFns)

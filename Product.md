@@ -7,7 +7,7 @@
   [images](#images): string[] = []
   [videos?](#videos): string[] = []
   [description](#description): string
-  [additionalSections](#additionalSections): IDescriptionSection[] = []
+  [additionalSections](#additionalSections): [IDescriptionSection](#description_section)[] = []
   currency?: string
   sku?: string
   brand?: string
@@ -102,3 +102,18 @@
   ❌  **It's an error:**
   * Using a text that's not the best describing the product.
   * Taking the description from different blocks of text on the page, it should be only only text paragraph.
+
+### additionalSections
+<h4 id="description_placement">DESCRIPTION_PLACEMENT</h4>
+<pre>
+  MAIN = 'MAIN_DESCRIPTION',
+  ADJACENT = 'ADJACENT_DESCRIPTION',
+  DISTANT = 'DISTANT_DESCRIPTION',
+</pre>
+
+<h4 id="description_section">IDescriptionSection</h4>
+<big><pre>
+  name: string
+  content: string
+  description_placement: [DESCRIPTION_PLACEMENT](#description_placement)
+</pre></big>

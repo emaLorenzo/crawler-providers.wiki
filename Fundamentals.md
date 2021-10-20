@@ -68,3 +68,7 @@ In order to extract the data for every variant is normal to need to click on the
 Puppeteer to achieve that.
 
 >Sometimes there are specific cases that are more difficult than others and maybe a college did already something similar, if you are stuck remember to use Slack to ask for help! 
+
+## Testing
+You will need to test you scraper to verify everything is ok, to do that [run the scraper](./Running-the-scraper) and use the generated JSON into the [QA Tool](https://qa-tool.crawler.scale.com/). Until you get use to the QA criteria it's recommended that before sending your JSON to QA, you review each field do and don'ts and make sure you don't need to change anything because if you do then QA will find out and it would be a waste of time. It happens to everyone of us, but it's always better to prevent se we can move faster.
+

@@ -1,3 +1,4 @@
+```js
 class Product {
   id: string
   title: string
@@ -29,6 +30,7 @@ class Product {
   sizeChartTitles?: string[]
   sizeChartData?: string[] | { [key: string]: any }
 }
+```
 
 **id**
   Unique identifier that represents the variant.

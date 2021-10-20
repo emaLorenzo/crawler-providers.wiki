@@ -2,7 +2,7 @@
   * [Fundamentals](./Fundamentals)
   * [Guides](./Guide)
     * [Creating a new scraper](./Creating-a-new-scraper)
-    * [The scraper config]()
+    * [The scraper config](./The-scraper-config)
     * [Running the scraper](./Running-the-scraper)
     * [Debugging](./Debugging)
   * [Known Issues](#)

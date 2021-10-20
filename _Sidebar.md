@@ -5,6 +5,7 @@
     * [The scraper config](./The-scraper-config)
     * [Running the scraper](./Running-the-scraper)
     * [Debugging](./Debugging)
+  * [Examples](./Examples)
   * [Known Issues](#)
     * [Blocking HTTP Headers](#)
     * [The Puppeteer instance don't match local](#)

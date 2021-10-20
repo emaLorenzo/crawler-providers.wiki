@@ -1,4 +1,4 @@
-```js
+```
 class Product {
   id: string
   title: string
@@ -33,6 +33,8 @@ class Product {
 ```
 
 **id**
+
   Unique identifier that represents the variant.
   For each variant combination there should be a different id. You can generate and id combining unique attribute values.
+
   Example: `${itemGroupId}-${variant.color}`

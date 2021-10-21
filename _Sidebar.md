@@ -13,4 +13,5 @@
   * [API Reference](./API)
     * [Product](./Product)
     * [postNavigateFns](./postNavigateFns)
+    * [preProcessFn](./preProcessFn)
     * [postProcessFns](./postProcessFns)

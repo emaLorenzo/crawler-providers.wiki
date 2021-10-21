@@ -2,8 +2,11 @@ Type: [`checkNotFound`](#checkNotFound) | [`customFunction`](#customFunction) | 
 
 Array of functions to be executed right after puppeteer's chromium navigates to the url to be scraped. The most common use case is for checking if the product is not found. 
 
+## Params
+
 ### checkNotFound
   Strategy for checking if the product is not found. Choose of the following templates for your use case.
+  
   
   ```
   {
@@ -37,6 +40,8 @@ Array of functions to be executed right after puppeteer's chromium navigates to 
   }
   ```
 
-### customFunction
-
 ### autoScroll
+  Executes `autoScroll` helper function.
+
+### customFunction
+  

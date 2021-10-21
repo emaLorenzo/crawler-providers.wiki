@@ -1,4 +1,4 @@
-Type: [`checkNotFound`](#checkNotFound) | [`customFunction`](#customFunction) | [`autoScroll`](#autoScroll) [].
+Type: [`checkNotFound`](#checkNotFound) | [`autoScroll`](#autoScroll) | [`customFunction`](#customFunction) [].
 
 Array of functions to be executed right after puppeteer's chromium navigates to the url to be scraped. The most common use case is for checking if the product is not found. 
 
@@ -52,6 +52,17 @@ Each option of the array is composed of a `fnName` and it's `fnParams`.
 
 ### autoScroll
   Executes `autoScroll` helper function.
+  No params needed.
 
 ### customFunction
+  Executes a custom function provided.
+
+  **fnParams:**
   
+  ```
+  {
+    fnCode: (fnParams, page, extractorsDataObj) => {
+      // your code here
+    }
+  }
+  ```

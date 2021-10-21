@@ -9,8 +9,6 @@ Array of functions to be executed right after puppeteer's chromium navigates to 
   
   ```
   fnName: checkNotFound
-  ```
-  ```
   fnParams: Choose of the following templates for your use case.
   ```
   

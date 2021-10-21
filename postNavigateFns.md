@@ -6,7 +6,9 @@ Each option of the array is composed of a `fnName` and it's `fnParams`.
 ```
 {
   fnName: checkNotFound
-  fnParams: Choose of the following templates for your use case.
+  fnParams: {
+    strategy: 'statusCode',
+  },
 }
 ```
 
@@ -15,7 +17,7 @@ Each option of the array is composed of a `fnName` and it's `fnParams`.
 ### checkNotFound
   Strategy for checking if the product is not found.
  
-  
+  **fnParams:**
   ```
   {
     strategy: 'statusCode'

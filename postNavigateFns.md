@@ -2,11 +2,17 @@ Type: [`checkNotFound`](#checkNotFound) | [`customFunction`](#customFunction) | 
 
 Array of functions to be executed right after puppeteer's chromium navigates to the url to be scraped. The most common use case is for checking if the product is not found. 
 
-## Params
+## Options
 
 ### checkNotFound
-  Strategy for checking if the product is not found. Choose of the following templates for your use case.
+  Strategy for checking if the product is not found.
   
+  ```
+  fnName: checkNotFound
+  ```
+  ```
+  fnParams: Choose of the following templates for your use case.
+  ```
   
   ```
   {

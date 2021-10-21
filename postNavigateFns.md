@@ -28,7 +28,7 @@ Array of functions to be executed right after puppeteer's chromium navigates to 
     selector: string
     matchingText: string
   }
-  ``
+  ```
   ```
   {
     strategy: 'selectorRegex'

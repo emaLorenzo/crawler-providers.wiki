@@ -3,7 +3,7 @@ Type: [`checkNotFound`](#pepe1) | [`customFunction`](#customFunction) | [`autoSc
 Array of functions to be executed right after puppeteer's chromium navigates to the url to be scraped. The most common use case is for checking if the product is not found. 
 
 ### checkNotFound
-  Strategy for checking if the product is not found. Choose of the following templates.
+  Strategy for checking if the product is not found. Choose of the following templates for your use case.
   
   ```
   {

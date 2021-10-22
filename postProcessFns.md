@@ -36,25 +36,20 @@ or just
 
   Sets as product description the content of the additional section that has set it's DESCRIPTION_PLACEMENT as MAIN.
 
-```
-"generateDescriptionFromMainDescription"
-```
   No params needed.
 
   It runs this snippet.
 ```js
-{
-  const mainDescription = entity.additionalSections.find(
-    e => e.description_placement === DESCRIPTION_PLACEMENT.MAIN,
-  )
-  if (mainDescription) {
-    entity.description = htmlToText(mainDescription?.content, {
-      selectors: [
-        { selector: 'a', options: { ignoreHref: true } },
-        { selector: 'img', format: 'skip' },
-      ],
-    })
-  }
+const mainDescription = entity.additionalSections.find(
+  e => e.description_placement === DESCRIPTION_PLACEMENT.MAIN,
+)
+if (mainDescription) {
+  entity.description = htmlToText(mainDescription?.content, {
+    selectors: [
+      { selector: 'a', options: { ignoreHref: true } },
+      { selector: 'img', format: 'skip' },
+    ],
+  })
 }
 ```
 
@@ -74,29 +69,54 @@ It takes the content of the additional sections, takes it's texts and adds them 
 It runs this snippet.
 
 ```js
-{
-  const {
-    fnParams: { maxLength = Infinity, filterRegexp = '' },
-  } = postProcessFnObj
-  entity.bullets = [
-    ...new Set([
-      ...(entity.bullets || []),
-      ...entity.additionalSections
-        .map(section =>
-          htmlToTextArray(section.content, {
-            selectors: [
-              { selector: 'a', options: { ignoreHref: true } },
-              { selector: 'img', format: 'skip' },
-            ],
-          }),
-        )
-        .flat()
-        .filter(
-          bullet =>
-            bullet.length < maxLength &&
-            (!filterRegexp || !bullet.match(new RegExp(filterRegexp))),
-        ),
-    ]),
-  ]
-}
+const {
+  fnParams: { maxLength = Infinity, filterRegexp = '' },
+} = postProcessFnObj
+entity.bullets = [
+  ...new Set([
+    ...(entity.bullets || []),
+    ...entity.additionalSections
+      .map(section =>
+        htmlToTextArray(section.content, {
+          selectors: [
+            { selector: 'a', options: { ignoreHref: true } },
+            { selector: 'img', format: 'skip' },
+          ],
+        }),
+      )
+      .flat()
+      .filter(
+        bullet =>
+          bullet.length < maxLength &&
+          (!filterRegexp || !bullet.match(new RegExp(filterRegexp))),
+      ),
+  ]),
+]
+```
+
+### extractBulletsFromAdjacentAdditionalSections
+
+It adds the text content of the additional section with the DESCRIPTION_PLACEMENT property as ADJACENT to the bullets.
+
+  No params needed.
+
+  It runs this snippet.
+
+```js
+entity.bullets = [
+  ...new Set([
+    ...(entity.bullets || []),
+    ...entity.additionalSections
+      .filter(section => section.description_placement === DESCRIPTION_PLACEMENT.ADJACENT)
+      .map(section =>
+        htmlToTextArray(section.content, {
+          selectors: [
+            { selector: 'a', options: { ignoreHref: true } },
+            { selector: 'img', format: 'skip' },
+          ],
+        }),
+      )
+      .flat(),
+  ]),
+]
 ```

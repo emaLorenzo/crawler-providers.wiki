@@ -10,4 +10,4 @@ Function to be executed after [postNavigateFns](./postNavigateFns) and before th
 
   Set empty headers to the Puppeteer instance. It could help to solve some problems with HTTP Headers.
 
-  It executes `await page.setExtraHTTPHeaders({})`l
+  It executes `await page.setExtraHTTPHeaders({})`.

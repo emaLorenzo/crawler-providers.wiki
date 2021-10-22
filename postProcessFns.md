@@ -269,3 +269,68 @@ It runs this snippet.
 ```js
 entity.videos = [...new Set(entity.videos || [])]
 ```
+
+### populateSizeAndColor
+
+Check if color and sizes are set in `options` and adds it to the corresponding `color` and `size` field. It can also check on `keyValuePairs` and populate `options` if it wasn't.
+
+```js
+const {
+  fnParams: {
+    colorKeys = ['Color', 'color'],
+    sizeKeys = ['Size', 'size'],
+    getFromKeyValuePairs = false,
+  },
+} = postProcessFnObj
+
+const getColorAndSizeFromObjectByKeys = object => {
+  const res: { color?: string; size?: string } = {}
+  Object.entries(object || {}).forEach(([key, value]) => {
+    if (colorKeys.includes(key) && value) {
+      res.color = value as string
+    }
+    if (sizeKeys.includes(key) && value) {
+      res.size = value as string
+    }
+  })
+  return res
+}
+
+const possibleSources = [entity.options]
+if (getFromKeyValuePairs && entity.keyValuePairs) {
+  if (Array.isArray(entity.keyValuePairs)) {
+    possibleSources.push(
+      entity.keyValuePairs.reduce((acc, data) => {
+        return { ...acc, ...data }
+      }, {}),
+    )
+  } else {
+    possibleSources.push(entity.keyValuePairs)
+  }
+}
+
+const { color, size } = possibleSources
+  .map(obj => getColorAndSizeFromObjectByKeys(obj))
+  .reduce((acc, res) => {
+    return { ...res, ...acc }
+  }, {})
+
+if (color && !entity.color) {
+  // If we didn't catch the color in the options but we got it in other sources, we want to include it to the options object
+  if (!entity.options) {
+    entity.options = { color }
+  } else if (!Object.keys(entity.options).some(key => colorKeys.includes(key))) {
+    entity.options = { color, ...entity.options }
+  }
+  entity.color = color
+}
+if (size && !entity.size) {
+  // If we didn't catch the size in the options but we got it in other sources, we want to include it to the options object
+  if (!entity.options) {
+    entity.options = { size }
+  } else if (!Object.keys(entity.options).some(key => sizeKeys.includes(key))) {
+    entity.options = { size, ...entity.options }
+  }
+  entity.size = size
+}
+```

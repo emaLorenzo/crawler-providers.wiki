@@ -15,3 +15,5 @@
     * [postNavigateFns](./postNavigateFns)
     * [preProcessFn](./preProcessFn)
     * [postProcessFns](./postProcessFns)
+    * [variantsExtractor](./variantsExtractor)
+    * [propertiesExtractors](./propertiesExtractors)

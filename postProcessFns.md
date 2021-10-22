@@ -344,3 +344,34 @@ if (size && !entity.size) {
   entity.size = size
 }
 ```
+
+### assureMainDescription
+
+Takes an array of `headerKeys` and finds the additionalSections that it's name matches any of the `headerKeys` provided. Those sections will be the fallback in case no DESCRIPTION.MAIN is assigned.
+
+**fnParams:**
+```
+{
+  headerKeys: string[]
+}
+```
+
+It runs this snippet.
+
+```js
+const {
+  fnParams: { headerKeys = [] },
+} = postProcessFnObj
+const mainDescription = entity.additionalSections.find(
+  e => e.description_placement === DESCRIPTION_PLACEMENT.MAIN,
+)
+if (!mainDescription) {
+  for (const header of headerKeys) {
+    const section = entity.additionalSections.find(e => e.name === header)
+    if (section) {
+      section.description_placement = DESCRIPTION_PLACEMENT.MAIN
+      break
+    }
+  }
+}
+```

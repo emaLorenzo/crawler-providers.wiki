@@ -120,3 +120,68 @@ entity.bullets = [
   ]),
 ]
 ```
+
+### extractKeyValuePairsFromAdditionalSections
+
+Adds key value pairs from the content of the additional sections. It accepts keys and values to filter.
+ 
+**fnParams:**
+
+```js
+{
+  filterLinesRegexp?: string[]
+  filterKeys?: string[]
+  filterValues?: string[]
+  maxLength?: number
+  maxKeyLength?: number
+}
+```
+
+It runs this snippet.
+
+```js
+const {
+  fnParams: {
+    filterLinesRegexp = [],
+    filterKeys = [],
+    filterValues = [],
+    maxLength = Infinity,
+    maxKeyLength = Infinity,
+  },
+} = postProcessFnObj
+const keyValuePairsArray: [string, string][] = []
+entity.additionalSections
+  .map(section =>
+    htmlToTextArray(section.content, {
+      selectors: [
+        { selector: 'a', options: { ignoreHref: true } },
+        { selector: 'img', format: 'skip' },
+      ],
+    }),
+  )
+  .flat()
+  .forEach(bullet => {
+    if (
+      !filterLinesRegexp.some(filterLineRegexp =>
+        bullet.match(new RegExp(filterLineRegexp)),
+      )
+    ) {
+      let [key, ...value] = bullet.split(':')
+      key = key.trim()
+      value = value.join(':').trim()
+
+      if (
+        key &&
+        key.length < maxKeyLength &&
+        value &&
+        value.length < maxLength &&
+        !filterKeys.some(filterKey => key.match(new RegExp(filterKey))) &&
+        !filterValues.some(filterValue => value.match(new RegExp(filterValue)))
+      ) {
+        keyValuePairsArray.push([key, value])
+      }
+    }
+  })
+
+entity.keyValuePairs = Object.fromEntries(keyValuePairsArray)
+```

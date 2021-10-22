@@ -60,6 +60,8 @@ or just
 
 ### extractBulletsFromAdditionalSections
 
+It takes the content of the additional sections, takes it's texts and adds them to the product bullets.
+
 **fnParams:**
 
 ```js
@@ -97,3 +99,4 @@ It runs this snippet.
     ]),
   ]
 }
+```

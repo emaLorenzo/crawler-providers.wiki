@@ -29,6 +29,6 @@ Table of contents:
 
 First time? let's start with [the fundamentals](./Fundamentals).
 
-Wanna take a look at the steps? There is this [guide for you](./Guide).
+Wanna take a look at the steps? There is this [guide for you](./Creating-a-new-scraper).
 
 If you are looking for something specific [take a look at the API](./API "API").

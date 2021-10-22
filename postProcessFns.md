@@ -36,6 +36,7 @@ or just
 
   Sets as product description the content of the additional section that has set it's DESCRIPTION_PLACEMENT as MAIN.
 
+  Assigning the string `generateDescriptionFromMainDescription` will execute the following code for the product.
 ```js
 {
   const mainDescription = entity.additionalSections.find(

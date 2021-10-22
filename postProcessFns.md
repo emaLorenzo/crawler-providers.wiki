@@ -282,6 +282,7 @@ Check if color and sizes are set in `options` and adds it to the corresponding `
   getFromKeyValuePairs?: boolean
 }
 ```
+It runs this snippet.
 
 ```js
 const {

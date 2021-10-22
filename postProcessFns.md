@@ -274,6 +274,15 @@ entity.videos = [...new Set(entity.videos || [])]
 
 Check if color and sizes are set in `options` and adds it to the corresponding `color` and `size` field. It can also check on `keyValuePairs` and populate `options` if it wasn't.
 
+**fnParams:**
+```
+{
+  colorKeys?: string[];
+  sizeKeys?: string[];
+  getFromKeyValuePairs?: boolean
+}
+```
+
 ```js
 const {
   fnParams: {

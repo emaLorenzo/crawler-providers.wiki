@@ -1,7 +1,4 @@
-Type:
-  
-<big><pre>
-  [`generateDescriptionFromMainDescription`](#generateDescriptionFromMainDescription) |
+Type: [`generateDescriptionFromMainDescription`](#generateDescriptionFromMainDescription) |
   [`extractBulletsFromAdditionalSections`](#extractBulletsFromAdditionalSections) |
   [`extractBulletsFromAdjacentAdditionalSections`](#extractBulletsFromAdjacentAdditionalSections) |
   [`extractKeyValuePairsFromAdditionalSections`](#extractKeyValuePairsFromAdditionalSections) |
@@ -13,4 +10,4 @@ Type:
   [`populateSizeAndColor`](#populateSizeAndColor) |
 [`assureMainDescription`](#assureMainDescription) |
   [`keepOnlyFirstMainDescription`](#keepOnlyFirstMainDescription) [].
-</pre></big>
+

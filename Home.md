@@ -7,19 +7,24 @@ This guide will walk you through the process of creating a scraper that collects
 _Our end goal is to create a product for each posible variants combination of a provider._
 
 Table of contents
-  * [Fundamentals](./Fundamentals)
-  * [Guides](./Guide)
+    * [Fundamentals](./Fundamentals)
+  * [Guides](./Guides)
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [The scraper config](./The-scraper-config)
     * [Running the scraper](./Running-the-scraper)
+    * [Using the Chrome extension](./Chrome-extension)
     * [Debugging](./Debugging)
+  * [Examples](./Examples)
   * [Known Issues](#)
     * [Blocking HTTP Headers](#)
     * [The Puppeteer instance don't match local](#)
   * [API Reference](./API)
     * [Product](./Product)
     * [postNavigateFns](./postNavigateFns)
+    * [preProcessFn](./preProcessFn)
     * [postProcessFns](./postProcessFns)
+    * [variantsExtractor](./variantsExtractor)
+    * [propertiesExtractors](./propertiesExtractors)
 
 First time? let's start with [the fundamentals](./Fundamentals).
 

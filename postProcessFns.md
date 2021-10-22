@@ -229,3 +229,19 @@ const images = entity.additionalSections
 
 entity.images = [...new Set([...entity.images, ...images])]
 ```
+
+### normalizeProduct
+
+Removes `higherPrice` if it's not higher than `realPrice` and removes images and videos duplicated.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+if (entity.realPrice === entity.higherPrice || entity.realPrice > entity.higherPrice) {
+  delete entity.higherPrice
+}
+entity.videos = [...new Set(entity.videos || [])]
+entity.images = [...new Set(entity.images || [])]
+```

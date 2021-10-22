@@ -39,7 +39,16 @@ or just
 ```
 "generateDescriptionFromMainDescription"
 ```
-  No params needed.
+**fnParams:**
+
+```js
+{
+  maxLength: number,
+  filterRegexp?: string,
+}
+```
+
+  It runs this snippet.
 ```js
 {
   const mainDescription = entity.additionalSections.find(
@@ -55,3 +64,34 @@ or just
   }
 }
 ```
+
+### extractBulletsFromAdditionalSections
+
+It runs this snippet.
+
+```js
+{
+  const {
+    fnParams: { maxLength = Infinity, filterRegexp = '' },
+  } = postProcessFnObj
+  entity.bullets = [
+    ...new Set([
+      ...(entity.bullets || []),
+      ...entity.additionalSections
+        .map(section =>
+          htmlToTextArray(section.content, {
+            selectors: [
+              { selector: 'a', options: { ignoreHref: true } },
+              { selector: 'img', format: 'skip' },
+            ],
+          }),
+        )
+        .flat()
+        .filter(
+          bullet =>
+            bullet.length < maxLength &&
+            (!filterRegexp || !bullet.match(new RegExp(filterRegexp))),
+        ),
+    ]),
+  ]
+}

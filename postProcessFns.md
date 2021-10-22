@@ -185,3 +185,23 @@ entity.additionalSections
 
 entity.keyValuePairs = Object.fromEntries(keyValuePairsArray)
 ```
+
+### extractVideosFromAdditionalSections
+
+Finds into the content of the additional sections urls matching YouTube or Vimeo videos and it adds them to the product videos.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+const youtubeVideos = entity.additionalSections
+  .map(s => s?.content?.replace(/\"|<|>/gim, '').match(youtubeRegex) || [])
+  .flat()
+  .filter(e => e !== '')
+const vimeoVideos = entity.additionalSections
+  .map(s => s?.content?.replace(/\"|<|>/gim, '').match(vimeoRegex) || [])
+  .flat()
+  .filter(e => e !== '')
+entity.videos = [...new Set([...entity.videos, ...youtubeVideos, ...vimeoVideos])] 
+```

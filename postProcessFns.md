@@ -16,7 +16,7 @@ Array of functions to be executed after the extractors finished scraping. This f
 Each option of the array could be composed of a `fnName` and it's `fnParams` or only a string indicating the function to be executed.
 
 For example:
-```
+```js
 {
   fnName: 'populateSizeAndColor',
   fnParams: {
@@ -29,3 +29,25 @@ or just
 `
 "deduplicateImages"
 `
+
+## Options
+
+### generateDescriptionFromMainDescription
+
+  Sets as product description the content of the additional section that has set it's DESCRIPTION_PLACEMENT as MAIN.
+
+```js
+{
+  const mainDescription = entity.additionalSections.find(
+    e => e.description_placement === DESCRIPTION_PLACEMENT.MAIN,
+  )
+  if (mainDescription) {
+    entity.description = htmlToText(mainDescription?.content, {
+      selectors: [
+        { selector: 'a', options: { ignoreHref: true } },
+        { selector: 'img', format: 'skip' },
+      ],
+    })
+  }
+}
+```

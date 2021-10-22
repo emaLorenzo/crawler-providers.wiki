@@ -347,7 +347,7 @@ if (size && !entity.size) {
 
 ### assureMainDescription
 
-Takes an array of `headerKeys` and finds the additionalSections that it's name matches any of the `headerKeys` provided. Those sections will be the fallback in case no DESCRIPTION.MAIN is assigned.
+Takes an array of `headerKeys` and finds the additionalSections that it's name matches any of the `headerKeys` provided. Those sections will be the fallback in case no `DESCRIPTION.MAIN` is assigned.
 
 **fnParams:**
 ```
@@ -374,4 +374,26 @@ if (!mainDescription) {
     }
   }
 }
+```
+
+### keepOnlyFirstMainDescription
+
+Checks if there is more than one additional section with `DESCRIPTION_PLACEMENT.MAIN` and if so, converts it to `DESCRIPTION_PLACEMENT.ADJACENT`.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+let alreadyMain = false
+entity.additionalSections.forEach(e => {
+  if (e.description_placement === DESCRIPTION_PLACEMENT.MAIN) {
+    if (alreadyMain) {
+      e.description_placement = DESCRIPTION_PLACEMENT.ADJACENT
+    }
+    if (!alreadyMain) {
+      alreadyMain = true
+    }
+  }
+})
 ```

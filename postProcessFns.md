@@ -39,14 +39,7 @@ or just
 ```
 "generateDescriptionFromMainDescription"
 ```
-**fnParams:**
-
-```js
-{
-  maxLength: number,
-  filterRegexp?: string,
-}
-```
+  No params needed.
 
   It runs this snippet.
 ```js
@@ -66,6 +59,15 @@ or just
 ```
 
 ### extractBulletsFromAdditionalSections
+
+**fnParams:**
+
+```js
+{
+  maxLength: number,
+  filterRegexp?: string,
+}
+```
 
 It runs this snippet.
 

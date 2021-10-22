@@ -245,3 +245,27 @@ if (entity.realPrice === entity.higherPrice || entity.realPrice > entity.higherP
 entity.videos = [...new Set(entity.videos || [])]
 entity.images = [...new Set(entity.images || [])]
 ```
+
+### deduplicateImages
+
+Removes images duplicated.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+entity.images = [...new Set(entity.images || [])]
+```
+
+### deduplicateVideos
+
+Removes videos duplicated.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+entity.videos = [...new Set(entity.videos || [])]
+```

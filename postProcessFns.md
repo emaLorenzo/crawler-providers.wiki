@@ -205,3 +205,27 @@ const vimeoVideos = entity.additionalSections
   .filter(e => e !== '')
 entity.videos = [...new Set([...entity.videos, ...youtubeVideos, ...vimeoVideos])] 
 ```
+
+### extractImagesFromAdditionalSections
+
+Finds into the content of the additional sections urls matching images and it adds them to the product images.
+
+No params needed.
+
+It runs this snippet.
+
+```js
+const HtmlRegexStrategy = getExtractorStrategy('images', 'htmlRegex')
+const imageExtractorRegex = HtmlRegexStrategy.getRegex()
+const images = entity.additionalSections
+  .map(
+    s =>
+      s?.content?.match(
+        new RegExp(imageExtractorRegex.source, imageExtractorRegex.flags),
+      ) || [],
+  )
+  .flat()
+  .filter(e => e !== '')
+
+entity.images = [...new Set([...entity.images, ...images])]
+```

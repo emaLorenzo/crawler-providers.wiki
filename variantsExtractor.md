@@ -3,7 +3,7 @@ Strategy used for extracting variants. Each strategy works specifically for a pr
 > 💡 It's highly recommended to check if the scraper you're making is on the list, if so you should use it's strategy. If it's not on the list and you need to create a variantExtractor please add your extractor to this docs.
 
 Type: [`default`](#`default`) | [`abersonexhibits`](#abersonexhibits) | [`novica`](#novica) | [`ustadium`](#ustadium) | [`ufcstore`](#ufcstore) | [`abersonexhibits`](#abersonexhibits) | [`kidizen`](#kidizen) | [`mylashbag`](#mylashbag) | [`kidizen`](#kidizen) | [`mylashbag`](#mylashbag) | [`opensky`](#opensky) | [`everythingbutwater`](#everythingbutwater) | [`teespring`](#teespring) | [`chalkcouture`](#chalkcouture) | [`vminnovations`](#vminnovations) | [`wanderbeauty`](#wanderbeauty) | [`shopakira`](#shopakira) | [`mobstub`](#mobstub) | [`hudabeauty`](#hudabeauty) | [`twobirch`](#twobirch) | [`wix`](#wix) | [`shopmoment`](#shopmoment) | [`persol`](#persol) | [`snapsupplements`](#snapsupplements) |[`cashaam`](#cashaam) | [`thehorsemafia`](#thehorsemafia) | [`rvca`](#rvca) | [`ibmWebsphereCommerce`](#ibmWebsphereCommerce) |
-[`merchbar`](#merchbar) | [`xkglow`](#xkglow) | [`bigcommerce`](#bigcommerce) | [`urbanoutfitters`](#urbanoutfitters) | [`cookieskids`](#cookieskids) | [`zarahome`](#zarahome) | [`adoreme`](#adoreme) | [`michaelkors`](#michaelkors) | [`nike`](#nike) | [`LivingSpaces`](#LivingSpaces) | [`kobo`](#kobo) | [].
+[`merchbar`](#merchbar) | [`xkglow`](#xkglow) | [`bigcommerce`](#bigcommerce) | [`urbanoutfitters`](#urbanoutfitters) | [`cookieskids`](#cookieskids) | [`zarahome`](#zarahome) | [`adoreme`](#adoreme) | [`michaelkors`](#michaelkors) | [`nike`](#nike) | [`LivingSpaces`](#LivingSpaces) | [`kobo`](#kobo).
 
 Use:
 

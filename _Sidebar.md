@@ -12,6 +12,7 @@
     * [The Puppeteer instance don't match local](#)
   * [API Reference](./API)
     * [Product](./Product)
+    * [scraperConfig](./scraperConfig)
     * [postNavigateFns](./postNavigateFns)
     * [preProcessFn](./preProcessFn)
     * [postProcessFns](./postProcessFns)

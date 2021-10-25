@@ -3,6 +3,7 @@
   * [Guides](./Guides)
     * [Creating a new scraper](./Creating-a-new-scraper)
     * [The scraper config](./The-scraper-config)
+    * [Creating a variants extractor](./Creating-a-variants-extractor)
     * [Running the scraper](./Running-the-scraper)
     * [Using the Chrome extension](./Chrome-extension)
     * [Debugging](./Debugging)

@@ -16,7 +16,7 @@ variantsExtractor: {
 
 ### default
 Use the default strategy when:
-* The provider site doesn't have variants: 
+* The provider site doesn't have any variants: 
   
   Sites of products that don't have options like colors or sizes.
   Example: [cut](https://buy.cut.com/collections/games/products/truth-or-drink-sin-expansion).

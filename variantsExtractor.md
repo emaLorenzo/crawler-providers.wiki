@@ -18,7 +18,9 @@ variantsExtractor: {
 Use the default strategy when:
 * The provider site doesn't have variants: 
   
-  Sites of products that don't have options like colors or sizes, 
+  Sites of products that don't have options like colors or sizes.
+  Example: [cut](https://buy.cut.com/collections/games/products/truth-or-drink-sin-expansion).
+
 * The variants change the url:
   If every time you select a variant, for example a color, the url changes you can use this strategy. That's because it will generate a different product for each url. So if the product have 3 different colors, it will scrape 3 different urls later.
-  Example: [alphaindustries](https://www.alphaindustries.com/collections/men-best-sellers/products/mjm21000c1-ma-1-bomber-jacket-heritage-m?variant=32275791118391)
+  Example: [alphaindustries](https://www.alphaindustries.com/collections/men-best-sellers/products/mjm21000c1-ma-1-bomber-jacket-heritage-m?variant=32275791118391).

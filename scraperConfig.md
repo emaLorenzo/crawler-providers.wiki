@@ -8,3 +8,5 @@ Object used to define how to scrape the [Product](./Product) fields for a specif
 [variantsExtractor?](./variantsExtractor): default | abersonexhibits | novica | ustadium | ufcstore | abersonexhibits | kidizen | mylashbag | kidizen | mylashbag | opensky | everythingbutwater | teespring | chalkcouture | vminnovations | wanderbeauty | shopakira | mobstub | hudabeauty | twobirch | wix | shopmoment | persol | snapsupplements |cashaam | thehorsemafia | rvca | ibmWebsphereCommerce | merchbar | xkglow | bigcommerce | urbanoutfitters | cookieskids | zarahome | adoreme | michaelkors | nike | LivingSpaces | kobo
 [propertiesExtractors](./propertiesExtractors): { [key: string]: TExtractor | TExtractor[] }
 </pre></big>
+
+![Scraper config flow diagram](./images/scraperConfig-flow.png)

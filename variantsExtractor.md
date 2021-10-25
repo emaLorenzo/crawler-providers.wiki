@@ -1,3 +1,5 @@
+Strategy used for extracting variants. Each strategy works specifically for a provider. Some data could be passed down to the [`propertiesExtractors`](./propertiesExtractors).
+
 > 💡 Keep in mind that as we are creating scrapers everyday there could be some missing. 
 
 Type: [`abersonexhibits`](#abersonexhibits) | [`novica`](#novica) | [`ustadium`](#ustadium) | [`ufcstore`](#ufcstore) | [`abersonexhibits`](#abersonexhibits) | [`kidizen`](#kidizen) | [`mylashbag`](#mylashbag) | [`kidizen`](#kidizen) | [`mylashbag`](#mylashbag) | [`opensky`](#opensky) | [`everythingbutwater`](#everythingbutwater) | [`teespring`](#teespring) | [`chalkcouture`](#chalkcouture) | [`vminnovations`](#vminnovations) | [`wanderbeauty`](#wanderbeauty) | [`shopakira`](#shopakira) | [`mobstub`](#mobstub) | [`hudabeauty`](#hudabeauty) | [`twobirch`](#twobirch) | [`wix`](#wix) | [`shopmoment`](#shopmoment) | [`persol`](#persol) | [`snapsupplements`](#snapsupplements) |[`cashaam`](#cashaam) | [`thehorsemafia`](#thehorsemafia) | [`rvca`](#rvca) | [`ibmWebsphereCommerce`](#ibmWebsphereCommerce) |

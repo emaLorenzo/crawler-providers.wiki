@@ -1,3 +1,5 @@
+Object used to define how to scrape the [Product](./Product) fields for a specific provider.
+
 <big><pre>
 [sectionSelector?](./The-scraper-config#-general-configuration): string
 [postNavigateFns?](./postNavigateFns): (checkNotFound | autoScroll | customFunction) []

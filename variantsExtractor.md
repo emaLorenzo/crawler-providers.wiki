@@ -1,5 +1,6 @@
 Strategy used for extracting variants. Each strategy works specifically for a provider. Some data could be passed down to the [`propertiesExtractors`](./propertiesExtractors) and be used in the `extractorParams` as `strategy: 'customData'`.
 
+## How it works
 The variantsExtractor will be executed before running the `propertiesExtractors`, and will search for the variants of the product. It will loop for any variants combination creating a new product for each iteration and sending back in a callback `customData` extracted. For example it could search for colors and sizes, make the combinations of those, loop them and in every loop also look for the `availability`. Then create a new [`Product`](./Product) and send to the propertiesExtractors the `color`, `size` and `availability`. The remaining fields will be taken from the propertiesExtractors.
 
 > 💡 It's highly recommended to check if the scraper you're making is on the list, if so you should use it's strategy. If it's not on the list and you need to create a variantExtractor please add your extractor to this docs.

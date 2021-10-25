@@ -30,4 +30,4 @@ Use the default strategy when:
   Example: [alphaindustries](https://www.alphaindustries.com/collections/men-best-sellers/products/mjm21000c1-ma-1-bomber-jacket-heritage-m?variant=32275791118391).
 
 ## My provider is not listed here
-If your provider is not listed, you should create your own variantsExtractor. [There is a guide](./Creating-a-variants-extractor) to help you in the process.
+If your provider is not listed and you don't meet the conditions to use the `default` strategy, you should create your own variantsExtractor. [There is a guide](./Creating-a-variants-extractor) to help you in the process.

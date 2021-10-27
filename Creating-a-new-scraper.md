@@ -1,4 +1,4 @@
-## Create your provider branch
+## Create your provider branch (not necessary in replit)
 
 First create a new branch for working on your provider, it has to follow the convention `provider/generalScraper__<provider>`.
 

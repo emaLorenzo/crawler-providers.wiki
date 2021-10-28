@@ -1,7 +1,5 @@
 Object used to define how to scrape the [Product](./Product) fields for a specific provider.
 
-https://www.loom.com/share/9b88eecae2d8466eb38f054ed2b15135
-
 <big><pre>
 [sectionSelector?](./The-scraper-config#-general-configuration): string
 [postNavigateFns?](./postNavigateFns): (checkNotFound | autoScroll | customFunction) []

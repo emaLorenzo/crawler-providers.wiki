@@ -36,6 +36,7 @@ _Parameters:_
     distant?: string[]
   }
   filteredSections?: string[]
+  filterEmptyHeaders?: boolean
 }
 ```
 
@@ -44,6 +45,7 @@ _Parameters:_
 - **`descriptionPlacements`**: _Optional_. Object to specify the description placement of any obtained section. The sections are matched if the string in the array is included in their header title.
 - **`defaultDescriptionPlacement`**: _Optional_. Default description placement to use in sections not specified in `descriptionPlacement`
 - **`filteredSections`**: _Optional_. An array of strings to filter sections by header title. If the header title match any `RegExp(string)` of the array is not returned.
+- **`filteredSections`**: _Optional_. Indicates if a section with an empty header should or should not be filtered
 
 #### Custom Data (`customData`)
 

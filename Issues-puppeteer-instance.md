@@ -1,7 +1,7 @@
 ### Problem
 Running the scraper you see a different page that you would in your browser. 
 
-### The cause
+### Proposed solution
 When the scraper is executed it runs a Puppeteer instance with a custom user agent probably different than yours in your browser. You can try setting a different user agent with the following snippet.
 
 ```js

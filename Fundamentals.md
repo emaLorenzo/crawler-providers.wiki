@@ -1,5 +1,7 @@
 Let's start by understanding what's the information we need to collect from each provider.
 
+https://www.loom.com/share/4932d34773e6400096bafd09d41937fb
+
 ## Product
 This are the pieces of a product, not every provider will have everything but you should take a deep look to fill as many fields of a product as posible. Always filling the product with information that's visible to the end user, so if you find additional info that's hidden in the source code that shouldn't be added.
 

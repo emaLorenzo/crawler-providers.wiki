@@ -190,7 +190,14 @@ entity.keyValuePairs = Object.fromEntries(keyValuePairsArray)
 
 Finds into the content of the additional sections urls matching YouTube or Vimeo videos and it adds them to the product videos.
 
-No params needed.
+**fnParams:**
+
+```js
+{
+  filterSectionsByName?: string[], // Filters sections with names matching any string in the array
+  filterSectionByType?: DESCRIPTION_PLACEMENT[] // Filters sections of any type present in array (Example: [DESCRIPTION_PLACEMENT.MAIN])
+}
+```
 
 It runs this snippet.
 

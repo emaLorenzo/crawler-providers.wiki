@@ -217,7 +217,14 @@ entity.videos = [...new Set([...entity.videos, ...youtubeVideos, ...vimeoVideos]
 
 Finds into the content of the additional sections urls matching images and it adds them to the product images.
 
-No params needed.
+**fnParams:**
+
+```js
+{
+  filterSectionsByName?: string[], // Filters sections with names matching any string in the array
+  filterSectionByType?: DESCRIPTION_PLACEMENT[] // Filters sections of any type present in array (Example: [DESCRIPTION_PLACEMENT.MAIN])
+}
+```
 
 It runs this snippet.
 

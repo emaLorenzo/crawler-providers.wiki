@@ -138,7 +138,30 @@ Example: `USD`.
 
 ### sku
 
+Type: `string`.
+
 Another id for the variant / family sometimes present visible in the PDP.
 
 ❌  **It's an error:**
   * Using a SKU found in the source page but not visible in the PDP.
+
+### brand
+
+Type: `string`.
+
+Brand name or designer of the product.
+
+✅ **It's not an error:**
+  * Brand not matching with site's name.
+  * Products from the same provider with different brands.
+
+❌  **It's an error:**
+  * Using a brands found in the source page but not visible in the PDP.
+
+### subBrand
+
+Type: `string`.
+
+Item brand that represents a different child / sub-brand beneath the family brand.
+
+Example: “JORDAN” from Nike.

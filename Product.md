@@ -120,10 +120,25 @@
 
   Type: `IDescriptionSection[]`. Required.
 
-  Most of the sites not only includes one text describing the product but various along the site,  we need to collect them all and not in plain-text but the HTML that wraps each description. The texts should be collected indicating with the `description_placement` property if it's HTML wrapping the main [description](#description), if it's adjacent (close) to the main description or if is distant (needs to scroll through the site or is hidden and needs clicks for it to appear).
+Most of the sites not only includes one text describing the product but various along the site,  we need to collect them all and not in plain-text but the HTML that wraps each description. The texts should be collected indicating with the `description_placement` property if it's HTML wrapping the main [description](#description), if it's adjacent (close) to the main description or if is distant (needs to scroll through the site or is hidden and needs clicks for it to appear).
 
   Example: `TODO: put good examples`.
 
   ❌  **It's an error:**
   * Using a text that's not the best describing the product.
   * Taking the description from different blocks of text on the page, it should be only only text paragraph.
+
+### currency
+
+Type: `string`.
+
+The currency used for the price.
+
+Example: `USD`.
+
+### sku
+
+Another id for the variant / family sometimes present visible in the PDP.
+
+❌  **It's an error:**
+  * Using a SKU found in the source page but not visible in the PDP.

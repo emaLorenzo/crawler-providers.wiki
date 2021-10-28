@@ -6,6 +6,8 @@ This guide will walk you through the process of creating a scraper that collects
 
 _Our end goal is to create a product for each posible variants combination of a provider._
 
+https://www.loom.com/share/64bdbe2a597e4277ac22d6c496d8cb11
+
 Table of contents:
 
   * [Fundamentals](./Fundamentals)

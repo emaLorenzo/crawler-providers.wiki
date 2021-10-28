@@ -8,26 +8,26 @@
   [videos?](#videos): string[] = []
   [description](#description): string
   [additionalSections](#additionalSections): [IDescriptionSection](#description_section)[] = []
-  currency?: string
-  sku?: string
-  brand?: string
-  subBrand?: string
-  size?: string
-  realPrice?: number
-  higherPrice?: number
-  availability?: boolean
-  itemGroupId?: string
-  color?: string
-  options?: { [key: string]: string }
-  gender?: string
-  breadcrumbs?: string[]
-  ageGroup?: string
-  bullets: string[] = []
-  keyValuePairs?: { [key: string]: string }
-  sizeChartHtml?: string
-  sizeChartUrls?: string[]
-  sizeChartTitles?: string[]
-  sizeChartData?: string[] | { [key: string]: any }
+  [currency](#currency)?: string
+  [sku?](#sku): string
+  [brand?](#brand): string
+  [subBrand?](#subBrand): string
+  [size?](#size): string
+  [realPrice?](#realPrice): number
+  [higherPrice?](#higherPrice): number
+  [availability?](#availability): boolean
+  [itemGroupId?](#itemGroupId): string
+  [color?](#color): string
+  [options?](#options): { [key: string]: string }
+  [gender?](#gender): string
+  [breadcrumbs?](#breadcrumbs): string[]
+  [ageGroup?](#ageGroup): string
+  [bullets](#bullets): string[] = []
+  [keyValuePairs?](#keyValuePairs): { [key: string]: string }
+  [sizeChartHtml?](#sizeChartHtml): string
+  [sizeChartUrls?](#sizeChartUrls): string[]
+  [sizeChartTitles?](#sizeChartTitles): string[]
+  [sizeChartData?](#sizeChartData): string[] | { [key: string]: any }
 </pre></big>
 
 ### id

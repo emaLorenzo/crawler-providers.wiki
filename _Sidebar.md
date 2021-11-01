@@ -10,7 +10,7 @@
   * [Examples](./Examples)
   * [Known Issues](#)
     * [Blocking HTTP Headers](#)
-    * [Puppeteer instance not matching local](./Issues-puppeteer-instance)
+    * [Puppeteer instance not matching local](./Puppeteer-instance-not-matching-local-browser)
   * [API Reference](./API)
     * [Product](./Product)
     * [scraperConfig](./scraperConfig)
